@@ -1,0 +1,11 @@
+student_number,name,course,grade
+1001,Alice,Python,8.5
+1001,Alice,SQL,7
+1002,Bob,Python,5.4
+1002,Bob,SQL,6
+1003,Charlie,Python,"4,5"
+1003,Charlie,SQL,abc
+1004,Yuri,Python,9
+1004,Yuri,SQL,8.5
+1005,John,Python,11
+1002,Bob,Python,7

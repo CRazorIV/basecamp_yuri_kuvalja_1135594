@@ -1,0 +1,50 @@
+{
+  "averages": [
+    {
+      "student_number": "1004",
+      "name": "Yuri",
+      "average": 8.8
+    },
+    {
+      "student_number": "1001",
+      "name": "Alice",
+      "average": 7.8
+    },
+    {
+      "student_number": "1002",
+      "name": "Bob",
+      "average": 5.7
+    },
+    {
+      "student_number": "1003",
+      "name": "Charlie",
+      "average": 4.5
+    }
+  ],
+  "failed": [
+    {
+      "student_number": "1003",
+      "name": "Charlie",
+      "course": "Python",
+      "grade": 4.5,
+      "passed": false
+    },
+    {
+      "student_number": "1002",
+      "name": "Bob",
+      "course": "Python",
+      "grade": 5.4,
+      "passed": false
+    }
+  ],
+  "courses": {
+    "Python": {
+      "count": 4,
+      "passed": 2
+    },
+    "SQL": {
+      "count": 3,
+      "passed": 3
+    }
+  }
+}
